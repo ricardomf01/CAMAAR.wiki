@@ -1,0 +1,16 @@
+Welcome to the CAMAAR wiki!
+
+Engenharia de Software 2026.1 - Turma 2
+
+
+Grupo:
+
+Alan
+
+Hugo
+
+Leandro
+
+Luan
+
+Ricardo
