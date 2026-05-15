@@ -1,0 +1,45 @@
+# Wiki - Home
+
+## 👋 Bem vindo à wiki do projeto CAMAAR Engenharia de Software 2026.1 - Turma 2
+Esta Wiki tem como finalidade documentar o desenvolvimento do **CAMAAR – Sistema de Avaliação de Atividades Acadêmicas Remotas do CIC**, apresentando as etapas de planejamento, implementação e garantia da qualidade do software ao longo das sprints do projeto.
+
+A documentação busca registrar decisões técnicas, regras de negócio, atribuições da equipe e evidências relacionadas à qualidade do sistema, servindo como instrumento de acompanhamento do desenvolvimento e também como entrega acadêmica do projeto.
+
+## 💼 Visão Geral do Projeto
+
+O **CAMAAR** é uma aplicação web desenvolvida para auxiliar no processo de avaliação acadêmica remota, oferecendo recursos para gerenciamento, aplicação e análise de avaliações de forma centralizada e organizada.
+
+Entre suas principais funcionalidades, destacam-se:
+
+* Criação e manutenção de templates de formulários;
+* Geração de formulários de avaliação vinculados às turmas;
+* Submissão de respostas pelos participantes;
+* Importação e sincronização de informações provenientes do SIGAA;
+* Visualização, análise e exportação dos resultados obtidos;
+* Controle de permissões com base em perfis de usuário e departamentos.
+
+O desenvolvimento do sistema foi conduzido com base em práticas de Engenharia de Software Ágil, priorizando aspectos como qualidade, modularidade, testabilidade e facilidade de manutenção do código.
+
+
+## 📁Organização DA Wiki
+
+### Sprint 1 - Planejamento e Especificação
+- Levantamento inicial dos requisitos e definição do escopo do projeto CAMAAR;
+- Modelagem do banco de dados por meio da criação do MER (Modelo Entidade-Relacionamento) do sistema;
+- Configuração inicial do repositório e organização do ambiente de desenvolvimento;
+- Realização de um spike de prototipação no Figma para definição preliminar da interface e da experiência do usuário do CAMAAR.
+
+➡️ Página: (🚧Em desenvolvimento🚧)
+
+
+## 👥 Equipe
+
+| Nome | Matrícula|
+|----------|----------|
+| Alan dos Santos Dias| 232007830| 
+|Hugo   | Matricula| 
+|Leandro Souza da Silva| 211031109| 
+|Luan   | 232036958   | 
+|Ricardo   | Matrícula  | 
+
+
