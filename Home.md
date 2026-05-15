@@ -29,7 +29,7 @@ O desenvolvimento do sistema foi conduzido com base em práticas de Engenharia d
 - Configuração inicial do repositório e organização do ambiente de desenvolvimento;
 - Realização de um spike de prototipação no Figma para definição preliminar da interface e da experiência do usuário do CAMAAR.
 
-➡️ Página: (🚧Em desenvolvimento🚧)
+➡️ Página: [🚧 Em desenvolvimento 🚧](https://github.com/ricardomf01/CAMAAR/wiki/Sprint-1)
 
 
 ## 👥 Equipe
