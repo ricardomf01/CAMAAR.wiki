@@ -21,7 +21,7 @@ Entre suas principais funcionalidades, destacam-se:
 O desenvolvimento do sistema foi conduzido com base em práticas de Engenharia de Software Ágil, priorizando aspectos como qualidade, modularidade, testabilidade e facilidade de manutenção do código.
 
 
-## 📁Organização DA Wiki
+## 📁Organização da Wiki
 
 ### Sprint 1 - Planejamento e Especificação
 - Levantamento inicial dos requisitos e definição do escopo do projeto CAMAAR;
