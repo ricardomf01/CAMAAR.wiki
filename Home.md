@@ -40,6 +40,6 @@ O desenvolvimento do sistema foi conduzido com base em práticas de Engenharia d
 |Hugo   | Matricula| 
 |Leandro Souza da Silva| 211031109| 
 |Luan   | 232036958   | 
-|Ricardo   | Matrícula  | 
+|Ricardo Martins Fortes | 190044179 | 
 
 
