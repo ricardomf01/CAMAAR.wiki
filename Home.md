@@ -37,7 +37,7 @@ O desenvolvimento do sistema foi conduzido com base em práticas de Engenharia d
 | Nome | Matrícula|
 |----------|----------|
 | Alan dos Santos Dias| 232007830| 
-|Hugo Macedo Ramos   | Matricula| 
+|Hugo Macedo Ramos   | 221037634| 
 |Leandro Souza da Silva| 211031109| 
 |Luan Ribeiro dos Santos  | 232036958   | 
 |Ricardo Martins Fortes | 190044179 | 
