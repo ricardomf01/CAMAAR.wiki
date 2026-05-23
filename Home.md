@@ -33,7 +33,7 @@ O desenvolvimento do sistema foi conduzido com base em práticas de Engenharia d
 - Criação dos cenários de testes de aceitação das histórias de usuário utilizando Cucumber;
 - Abertura de Pull Request (PR) no repositório principal contendo as especificações dos testes.
 - Geração do documento com todas as especificações do projeto com o link do repositório e os dados da equipe;
-- Criação da wili.
+- Criação da wiki.
 
 ➡️ Página: [✅ Finalizado ✅](https://github.com/ricardomf01/CAMAAR/wiki/Sprint-1)
 
