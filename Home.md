@@ -23,15 +23,22 @@ O desenvolvimento do sistema foi conduzido com base em práticas de Engenharia d
 
 ## 📁Organização da Wiki
 
-### Sprint 1 - Planejamento e Especificação
+### Sprint 1 - Planejamento e Especificação (Primeira parte)
 - Levantamento inicial dos requisitos e definição do escopo do projeto CAMAAR;
 - Modelagem do banco de dados por meio da criação do MER (Modelo Entidade-Relacionamento) do sistema;
 - Configuração inicial do repositório e organização do ambiente de desenvolvimento;
 - Realização de um spike de prototipação no Figma para definição preliminar da interface e da experiência do usuário do CAMAAR.
 
-➡️ Página: [🚧 Em desenvolvimento 🚧](https://github.com/ricardomf01/CAMAAR/wiki/Sprint-1)
+### Sprint 1 - Especificação dos cenários BDD (Segunda parte)
+- Criação dos cenários de testes de aceitação das histórias de usuário utilizando Cucumber;
+- Abertura de Pull Request (PR) no repositório principal contendo as especificações dos testes.
+- Geração do documento com todas as especificações do projeto com o link do repositório e os dados da equipe;
+- Criação da wili.
 
+➡️ Página: [✅ Finalizado ✅](https://github.com/ricardomf01/CAMAAR/wiki/Sprint-1)
 
+### Sprint 2
+➡️ Página: [🚧 Em desenvolvimento 🚧](https://github.com/ricardomf01/CAMAAR/wiki/Sprint-2)
 ## 👥 Equipe
 
 | Nome | Matrícula|
