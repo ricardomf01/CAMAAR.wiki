@@ -20,6 +20,14 @@ Entre suas principais funcionalidades, destacam-se:
 
 O desenvolvimento do sistema foi conduzido com base em práticas de Engenharia de Software Ágil, priorizando aspectos como qualidade, modularidade, testabilidade e facilidade de manutenção do código.
 
+## 🌿Política de Branching
+O fluxo de versionamento e integração do projeto segue uma estratégia desenhada para garantir a estabilidade do código e facilitar o trabalho em equipe. A nossa política funciona da seguinte maneira:
+- **Branches Individuais/Feature** (alan, hugo, leandro, luan, ricardo): Cada membro da equipe possui sua própria branch de trabalho isolada para desenvolver suas tarefas e features.
+- **Branches de Sprint (ex: sprint-1):** Funciona como um ambiente de homologação e integração. Ao final de cada sprint, os desenvolvedores abrem um Pull Request (PR) de suas branches individuais para a branch da sprint correspondente.
+- **Branch main (default):** Representa o código de produção estável. O código só é enviado (via PR) da branch da sprint para a main após a realização de testes, correção de eventuais bugs e aprovação de que tudo está funcionando conforme o esperado.
+
+## 📊 Planejamento e Métricas
+**Atenção Equipe:** É obrigatório atribuir os pontos para todas as histórias de usuário durante o planejamento de cada etapa. Essa pontuação é estritamente necessária para o cálculo da métrica de Velocity do grupo, permitindo medir a quantidade de trabalho entregue por ciclo e ajudando a refinar as estimativas para as próximas sprints.
 
 ## 📁Organização da Wiki
 
