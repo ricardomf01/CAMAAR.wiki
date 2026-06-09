@@ -43,11 +43,18 @@ O fluxo de versionamento e integração do projeto segue uma estratégia desenha
 - Geração do documento com todas as especificações do projeto com o link do repositório e os dados da equipe;
 - Criação da wiki.
 
-➡️ Página: [✅ Finalizado ✅](https://github.com/ricardomf01/CAMAAR/wiki/Sprint-1)
+➡️ Página da Sprint 1: (https://github.com/ricardomf01/CAMAAR/wiki/Sprint-1)
 
-### Sprint 2
-➡️ Página: [🚧 Em desenvolvimento 🚧](https://github.com/ricardomf01/CAMAAR/wiki/Sprint-2)
-## 👥 Equipe
+
+### Sprint 2 - Implementação e Testes
+- Implementação das features a partir dos cenários BDD que foram especificados na segunda etapa da Sprint 1;
+- Implementação com sucesso dos respectivos testes utilizando o RSpec;
+- Documentação das features desenvolvidas na Wiki do repositório;
+- Organização e atualização do kanban de issues utilizando a interface de projetos do GitHub (dividido nas lanes: Backlog, Doing e Done - Accepted);
+- Atualização do repositório do Github da equipe, incluindo a recomendação de criação de uma branch de versão (release) e a abertura do Pull Request final.
+
+➡️ Página da Sprint 2: (https://github.com/ricardomf01/CAMAAR/wiki/Sprint-2)
+
 
 | Nome | Matrícula|
 |----------|----------|
