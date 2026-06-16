@@ -4,14 +4,13 @@
 Aplicação do desenvolvimento guiado por testes (BDD/TDD) e ciclo **Red-Green-Refactor**. O foco desta sprint é a execução dos testes de integração (RSpec), a implementação real do código (Models, Views, Controllers) e a refatoração, mantendo o rigor em commits atômicos baseados no padrão semântico.
 
 ### 📋 Atribuições por Módulo
-
 **Alan — Módulo: Gerenciamento de Templates de Formulário**
 
 Responsabilidade: Cuidar da arquitetura dos moldes das avaliações (estruturas reutilizáveis).
 - Implementação e testes da **Issue #102** — Criar template de formulário.
 - Implementação e testes da **Issue #111** — Visualização dos templates criados.
 - Implementação e testes da **Issue #112** — Edição e deleção de templates.
-
+- **Apoio e colaboração ativa no desenvolvimento, integração e estabilização de testes das issues de Ricardo (Integração e Sincronização SIGAA) e Leandro (Validações de Formulários, Geração de Relatórios e Gestão de Departamentos).**
 
 **Hugo — Módulo: Ciclo de Vida e Preenchimento de Avaliações**
 
