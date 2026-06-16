@@ -10,7 +10,7 @@ Responsabilidade: Cuidar da arquitetura dos moldes das avaliações (estruturas 
 - Implementação e testes da **Issue #102** — Criar template de formulário.
 - Implementação e testes da **Issue #111** — Visualização dos templates criados.
 - Implementação e testes da **Issue #112** — Edição e deleção de templates.
-- **Apoio e colaboração ativa no desenvolvimento, integração e estabilização de testes das issues de Ricardo (Integração e Sincronização SIGAA) e Leandro (Validações de Formulários, Geração de Relatórios e Gestão de Departamentos).**
+- Apoio e colaboração ativa no desenvolvimento, integração e estabilização de testes das issues de Ricardo (Integração e Sincronização SIGAA) e Leandro (Validações de Formulários, Geração de Relatórios e Gestão de Departamentos).
 
 **Hugo — Módulo: Ciclo de Vida e Preenchimento de Avaliações**
 
