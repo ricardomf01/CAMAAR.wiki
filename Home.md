@@ -45,7 +45,6 @@ O fluxo de versionamento e integração do projeto segue uma estratégia desenha
 
 ➡️ [Página da Sprint 1](https://github.com/ricardomf01/CAMAAR/wiki/Sprint-1)
 
-
 ### Sprint 2 - Implementação e Testes
 - Implementação das features a partir dos cenários BDD que foram especificados na segunda etapa da Sprint 1;
 - Implementação com sucesso dos respectivos testes utilizando o RSpec;
@@ -55,13 +54,24 @@ O fluxo de versionamento e integração do projeto segue uma estratégia desenha
 
 ➡️ [Página da Sprint 2](https://github.com/ricardomf01/CAMAAR/wiki/Sprint-2)
 
+### Sprint 3 - Refatoração, Documentação e Cobertura de Testes
+- Refatoração dos controllers para reduzir a complexidade e satisfazer ABC Score < 20;
+- Aumento da cobertura de testes para acima de 90%;
+- Escrita de testes de integração e cenários Happy/Sad;
+- Documentação RDoc detalhada de todos os métodos dos controllers.
 
+➡️ [Página da Sprint 3](https://github.com/ricardomf01/CAMAAR/wiki/Sprint-3)
+
+## Sprints
+* [[Sprint 1]]
+* [[Sprint 2]]
+* [[Sprint 3]]
+
+## Grupo
 | Nome | Matrícula|
 |----------|----------|
 | Alan dos Santos Dias| 232007830| 
-|Hugo Macedo Ramos   | 221037634| 
-|Leandro Souza da Silva| 211031109| 
-|Luan Ribeiro dos Santos  | 232036958   | 
-|Ricardo Martins Fortes | 190044179 | 
-
-
+| Hugo Macedo Ramos   | 221037634| 
+| Leandro Souza da Silva| 211031109| 
+| Luan Ribeiro dos Santos  | 232036958   | 
+| Ricardo Martins Fortes | 190044179 | 
